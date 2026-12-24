@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T08:51:06.914984649Z",
+  "generated_at": "2026-12-24T16:29:46.962899081Z",
   "checks": [
     {
       "monitor_id": "google-http",
@@ -358,28 +358,28 @@
         "record_type": "A",
         "resolver_results": [
           {
+            "duration": 3835134,
             "resolver": "system",
             "response": [
               "142.251.34.206",
               "2607:f8b0:400a:801::200e"
-            ],
-            "duration": 3835134
+            ]
           },
           {
+            "duration": 14164709,
             "resolver": "google",
             "response": [
               "142.251.33.206",
               "2607:f8b0:400a:803::200e"
-            ],
-            "duration": 14164709
+            ]
           },
           {
+            "duration": 5948742,
             "resolver": "cloudflare",
             "response": [
               "142.250.73.110",
               "2607:f8b0:400a:803::200e"
-            ],
-            "duration": 5948742
+            ]
           }
         ],
         "warning": false
@@ -397,25 +397,25 @@
         "record_type": "A",
         "resolver_results": [
           {
+            "duration": 2262088,
             "resolver": "system",
             "response": [
               "48.202.91.176"
-            ],
-            "duration": 2262088
+            ]
           },
           {
+            "duration": 20288367,
             "resolver": "google",
             "response": [
               "172.194.218.192"
-            ],
-            "duration": 20288367
+            ]
           },
           {
+            "duration": 6100237,
             "resolver": "cloudflare",
             "response": [
               "48.202.91.176"
-            ],
-            "duration": 6100237
+            ]
           }
         ],
         "warning": false
@@ -433,34 +433,34 @@
         "record_type": "A",
         "resolver_results": [
           {
+            "duration": 8220748,
             "resolver": "system",
             "response": [
               "104.16.132.229",
               "104.16.133.229",
               "2606:4700::6810:84e5",
               "2606:4700::6810:85e5"
-            ],
-            "duration": 8220748
+            ]
           },
           {
+            "duration": 20731754,
             "resolver": "google",
             "response": [
               "104.16.133.229",
               "104.16.132.229",
               "2606:4700::6810:85e5",
               "2606:4700::6810:84e5"
-            ],
-            "duration": 20731754
+            ]
           },
           {
+            "duration": 6286278,
             "resolver": "cloudflare",
             "response": [
               "104.16.132.229",
               "104.16.133.229",
               "2606:4700::6810:85e5",
               "2606:4700::6810:84e5"
-            ],
-            "duration": 6286278
+            ]
           }
         ],
         "warning": false
@@ -478,28 +478,28 @@
         "record_type": "A",
         "resolver_results": [
           {
+            "duration": 43117484,
             "resolver": "system",
             "response": [
               "198.35.26.224",
               "2620:0:863:ed1a::1"
-            ],
-            "duration": 43117484
+            ]
           },
           {
+            "duration": 68292417,
             "resolver": "google",
             "response": [
               "198.35.26.224",
               "2620:0:863:ed1a::1"
-            ],
-            "duration": 68292417
+            ]
           },
           {
+            "duration": 7375592,
             "resolver": "cloudflare",
             "response": [
               "198.35.26.224",
               "2620:0:863:ed1a::1"
-            ],
-            "duration": 7375592
+            ]
           }
         ],
         "warning": false
@@ -517,12 +517,291 @@
         "record_type": "A",
         "resolver_results": [
           {
+            "duration": 40991842,
+            "resolver": "system",
+            "response": [
+              "35.190.14.201",
+              "2600:1901:0:c197::"
+            ]
+          },
+          {
+            "duration": 5618115,
+            "resolver": "google",
+            "response": [
+              "35.190.14.201",
+              "2600:1901:0:c197::"
+            ]
+          },
+          {
+            "duration": 6961365,
+            "resolver": "cloudflare",
+            "response": [
+              "35.190.14.201",
+              "2600:1901:0:c197::"
+            ]
+          }
+        ],
+        "warning": false
+      }
+    },
+    {
+      "monitor_id": "google-http",
+      "type": "http",
+      "status": "success",
+      "started_at": "2026-12-24T16:29:46.96336992Z",
+      "finished_at": "2026-12-24T16:29:47.054639252Z",
+      "duration": 91269332,
+      "details": {
+        "response_bytes": 90307,
+        "status_code": 200
+      }
+    },
+    {
+      "monitor_id": "github-http",
+      "type": "http",
+      "status": "success",
+      "started_at": "2026-12-24T16:29:47.054651456Z",
+      "finished_at": "2026-12-24T16:29:47.137567676Z",
+      "duration": 82916220,
+      "details": {
+        "response_bytes": 532387,
+        "status_code": 200
+      }
+    },
+    {
+      "monitor_id": "cloudflare-http",
+      "type": "http",
+      "status": "success",
+      "started_at": "2026-12-24T16:29:47.137588935Z",
+      "finished_at": "2026-12-24T16:29:47.354504518Z",
+      "duration": 216915583,
+      "details": {
+        "body_truncated": true,
+        "response_bytes": 1048576,
+        "status_code": 200
+      }
+    },
+    {
+      "monitor_id": "wikipedia-http",
+      "type": "http",
+      "status": "success",
+      "started_at": "2026-12-24T16:29:47.354552952Z",
+      "finished_at": "2026-12-24T16:29:47.451908171Z",
+      "duration": 97355219,
+      "details": {
+        "response_bytes": 122176,
+        "status_code": 200
+      }
+    },
+    {
+      "monitor_id": "mozilla-http",
+      "type": "http",
+      "status": "success",
+      "started_at": "2026-12-24T16:29:47.451921444Z",
+      "finished_at": "2026-12-24T16:29:47.516608929Z",
+      "duration": 64687485,
+      "details": {
+        "response_bytes": 48533,
+        "status_code": 200
+      }
+    },
+    {
+      "monitor_id": "openai-http",
+      "type": "http",
+      "status": "success",
+      "started_at": "2026-12-24T16:29:47.516621134Z",
+      "finished_at": "2026-12-24T16:29:47.604983393Z",
+      "duration": 88362259,
+      "details": {
+        "response_bytes": 457184,
+        "status_code": 200
+      }
+    },
+    {
+      "monitor_id": "google-dns",
+      "type": "dns",
+      "status": "success",
+      "started_at": "2026-12-24T16:29:47.604995393Z",
+      "finished_at": "2026-12-24T16:29:47.636976835Z",
+      "duration": 31981442,
+      "details": {
+        "query": "google.com",
+        "record_type": "A",
+        "resolver_results": [
+          {
+            "resolver": "system",
+            "response": [
+              "142.250.73.78",
+              "2607:f8b0:400a:809::200e"
+            ],
+            "duration": 1306729
+          },
+          {
+            "resolver": "google",
+            "response": [
+              "142.251.45.142",
+              "2607:f8b0:400a:801::200e"
+            ],
+            "duration": 13085637
+          },
+          {
+            "resolver": "cloudflare",
+            "response": [
+              "192.179.26.139",
+              "192.179.26.113",
+              "192.179.26.138",
+              "192.179.26.101",
+              "192.179.26.100",
+              "192.179.26.102",
+              "2607:f8b0:400e:c01::8b",
+              "2607:f8b0:400e:c01::65",
+              "2607:f8b0:400e:c01::71",
+              "2607:f8b0:400e:c01::66"
+            ],
+            "duration": 17579979
+          }
+        ],
+        "warning": false
+      }
+    },
+    {
+      "monitor_id": "github-dns",
+      "type": "dns",
+      "status": "success",
+      "started_at": "2026-12-24T16:29:47.636985711Z",
+      "finished_at": "2026-12-24T16:29:47.671388848Z",
+      "duration": 34403137,
+      "details": {
+        "query": "github.com",
+        "record_type": "A",
+        "resolver_results": [
+          {
+            "resolver": "system",
+            "response": [
+              "172.194.155.208"
+            ],
+            "duration": 567213
+          },
+          {
+            "resolver": "google",
+            "response": [
+              "48.202.10.80"
+            ],
+            "duration": 24788078
+          },
+          {
+            "resolver": "cloudflare",
+            "response": [
+              "20.29.134.23"
+            ],
+            "duration": 9039446
+          }
+        ],
+        "warning": false
+      }
+    },
+    {
+      "monitor_id": "cloudflare-dns",
+      "type": "dns",
+      "status": "success",
+      "started_at": "2026-12-24T16:29:47.671395863Z",
+      "finished_at": "2026-12-24T16:29:47.708390825Z",
+      "duration": 36994962,
+      "details": {
+        "query": "cloudflare.com",
+        "record_type": "A",
+        "resolver_results": [
+          {
+            "resolver": "system",
+            "response": [
+              "104.16.132.229",
+              "104.16.133.229",
+              "2606:4700::6810:85e5",
+              "2606:4700::6810:84e5"
+            ],
+            "duration": 7134213
+          },
+          {
+            "resolver": "google",
+            "response": [
+              "104.16.132.229",
+              "104.16.133.229",
+              "2606:4700::6810:85e5",
+              "2606:4700::6810:84e5"
+            ],
+            "duration": 23060154
+          },
+          {
+            "resolver": "cloudflare",
+            "response": [
+              "104.16.133.229",
+              "104.16.132.229",
+              "2606:4700::6810:84e5",
+              "2606:4700::6810:85e5"
+            ],
+            "duration": 6767233
+          }
+        ],
+        "warning": false
+      }
+    },
+    {
+      "monitor_id": "wikipedia-dns",
+      "type": "dns",
+      "status": "success",
+      "started_at": "2026-12-24T16:29:47.708410459Z",
+      "finished_at": "2026-12-24T16:29:47.807182758Z",
+      "duration": 98772299,
+      "details": {
+        "query": "wikipedia.org",
+        "record_type": "A",
+        "resolver_results": [
+          {
+            "resolver": "system",
+            "response": [
+              "198.35.26.224",
+              "2620:0:863:ed1a::1"
+            ],
+            "duration": 21991278
+          },
+          {
+            "resolver": "google",
+            "response": [
+              "198.35.26.224",
+              "2620:0:863:ed1a::1"
+            ],
+            "duration": 68840677
+          },
+          {
+            "resolver": "cloudflare",
+            "response": [
+              "198.35.26.224",
+              "2620:0:863:ed1a::1"
+            ],
+            "duration": 7932696
+          }
+        ],
+        "warning": false
+      }
+    },
+    {
+      "monitor_id": "mozilla-dns",
+      "type": "dns",
+      "status": "success",
+      "started_at": "2026-12-24T16:29:47.807189935Z",
+      "finished_at": "2026-12-24T16:29:47.835076172Z",
+      "duration": 27886237,
+      "details": {
+        "query": "mozilla.org",
+        "record_type": "A",
+        "resolver_results": [
+          {
             "resolver": "system",
             "response": [
               "35.190.14.201",
               "2600:1901:0:c197::"
             ],
-            "duration": 40991842
+            "duration": 6731358
           },
           {
             "resolver": "google",
@@ -530,7 +809,7 @@
               "35.190.14.201",
               "2600:1901:0:c197::"
             ],
-            "duration": 5618115
+            "duration": 13365065
           },
           {
             "resolver": "cloudflare",
@@ -538,7 +817,7 @@
               "35.190.14.201",
               "2600:1901:0:c197::"
             ],
-            "duration": 6961365
+            "duration": 7782253
           }
         ],
         "warning": false
