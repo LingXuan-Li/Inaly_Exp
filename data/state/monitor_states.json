@@ -3,13 +3,13 @@
     "state": "operational",
     "failure_count": 0,
     "recovery_count": 0,
-    "last_run": "2027-01-01T18:51:41.756707734Z"
+    "last_run": "2027-01-02T00:42:45.886553846Z"
   },
   "cloudflare-http": {
     "state": "operational",
     "failure_count": 0,
     "recovery_count": 0,
-    "last_run": "2027-01-01T18:51:41.244283539Z"
+    "last_run": "2027-01-02T00:42:45.663092093Z"
   },
   "example-dns": {
     "state": "operational",
@@ -27,54 +27,54 @@
     "state": "operational",
     "failure_count": 0,
     "recovery_count": 0,
-    "last_run": "2027-01-01T18:51:41.688774181Z"
+    "last_run": "2027-01-02T00:42:45.86633737Z"
   },
   "github-http": {
     "state": "operational",
     "failure_count": 0,
     "recovery_count": 0,
-    "last_run": "2027-01-01T18:51:40.989856163Z"
+    "last_run": "2027-01-02T00:42:45.452234391Z"
   },
   "google-dns": {
     "state": "operational",
     "failure_count": 0,
     "recovery_count": 0,
-    "last_run": "2027-01-01T18:51:41.632344833Z"
+    "last_run": "2027-01-02T00:42:45.852367424Z"
   },
   "google-http": {
     "state": "operational",
     "failure_count": 0,
     "recovery_count": 0,
-    "last_run": "2027-01-01T18:51:40.782836125Z"
+    "last_run": "2027-01-02T00:42:45.343018Z"
   },
   "mozilla-dns": {
     "state": "operational",
     "failure_count": 0,
     "recovery_count": 0,
-    "last_run": "2027-01-01T18:51:41.91681389Z"
+    "last_run": "2027-01-02T00:42:45.974162044Z"
   },
   "mozilla-http": {
     "state": "operational",
     "failure_count": 0,
     "recovery_count": 0,
-    "last_run": "2027-01-01T18:51:41.451356692Z"
+    "last_run": "2027-01-02T00:42:45.740411079Z"
   },
   "openai-http": {
     "state": "operational",
     "failure_count": 0,
     "recovery_count": 0,
-    "last_run": "2027-01-01T18:51:41.581663896Z"
+    "last_run": "2027-01-02T00:42:45.822741731Z"
   },
   "wikipedia-dns": {
     "state": "operational",
     "failure_count": 0,
     "recovery_count": 0,
-    "last_run": "2027-01-01T18:51:41.86607869Z"
+    "last_run": "2027-01-02T00:42:45.956556935Z"
   },
   "wikipedia-http": {
     "state": "operational",
     "failure_count": 0,
     "recovery_count": 0,
-    "last_run": "2027-01-01T18:51:41.357455509Z"
+    "last_run": "2027-01-02T00:42:45.685197926Z"
   }
 }
